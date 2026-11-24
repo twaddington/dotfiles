@@ -25,6 +25,8 @@
     recent = branch --format='%(if)%(HEAD)%(then)%(color:green)%(end)%(HEAD) %(align:left,16)%(committerdate:relative)%(end)%(refname:short)'
     ; show recent branches
     recents = recent
+    ; new working branch
+    nb = "!f() { git checkout -b \"tw/$1\"; }; f"
 [branch]
     sort = -committerdate
 [tag]
@@ -35,3 +37,5 @@
     ff = only
 [init]
     defaultBranch = main
+[credential "https://git.heroku.com"]
+    helper = !heroku git:credentials

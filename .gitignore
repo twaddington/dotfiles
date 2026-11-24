@@ -22,3 +22,5 @@ Pipfile.lock
 out/
 gen/
 build/
+
+**/.claude/settings.local.json
