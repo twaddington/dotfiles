@@ -15,6 +15,11 @@ workspace.xml
 
 .vim/.netrwhist
 
+# Config
+
+*.local
+*.local.*
+
 # Python
 Pipfile.lock
 
@@ -23,4 +28,5 @@ out/
 gen/
 build/
 
-**/.claude/settings.local.json
+# Agents
+-**/.claude/settings.local.json

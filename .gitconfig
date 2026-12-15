@@ -26,7 +26,9 @@
     ; show recent branches
     recents = recent
     ; new working branch
-    nb = "!f() { git checkout -b \"tw/$1\"; }; f"
+    cob = "!f() { git checkout -b \"tw/$1\"; }; f"
+    ; list stale branches
+    stale = !fish -c 'git-stale $argv' --
 [branch]
     sort = -committerdate
 [tag]
